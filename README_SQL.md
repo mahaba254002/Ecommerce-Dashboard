@@ -1227,7 +1227,7 @@ ORDER BY rango_tiempo_entrega;
 │
 ├── 📝 README_SQL.md                      ← Este archivo (SQL Server)
 ├── 📝 README_BRZ_PowerBI.md              ← Documentación Power BI
-├── 📋 BRZ_Ecommerce_Documentacion.pdf        ← Documentación ejecutiva completa
+├── 📋 BRZ_Ecommerce_Documentation.pdf        ← Documentación ejecutiva completa
 │
 ├── 🗄️ 01_Brz_Ecommerce_Database_Setup.sql
 ├── 🗄️ 02_Brz_Ecommerce_Data_Model_Views.sql
@@ -1238,15 +1238,15 @@ ORDER BY rango_tiempo_entrega;
     ├── Ventas_2.png
     ├── Ventas_Dark_mode.png
     ├── Ventas_2_Dark_Mode.png
-    ├── Desempeno.png
-    ├── Desempeno_2.png
+    ├── Performance.png
+    ├── Performance_2.png
     ├── Desempeno_Dark_Mode.png
     ├── Desempeno_2_Dark_Mode.png
-    ├── Historico_de_ventas.png
+    ├── Sales_History.png
     ├── Historico_de_ventas_Dark_Mode.png
-    ├── Tabla_Categoria_Productos.png
+    ├── Product_Category_Table.png
     ├── Tabla_Categorias_Productos_Dark_Mode.png
-    ├── Tabla_de_Productos.png
+    ├── Products_Table.png
     └── Tabla_Productos_Dark_Mode.png
 ```
 
